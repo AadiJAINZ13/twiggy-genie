@@ -1,0 +1,8 @@
+.git
+.venv
+.env
+.env.*
+**/__pycache__
+**/*.pyc
+data/twiggy_users.sqlite3*
+data/*.sqlite3

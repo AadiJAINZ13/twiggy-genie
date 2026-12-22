@@ -1,0 +1,10 @@
+# Step 11 • Accounts and preferences
+
+Extract in the project root after Step 10. Keep the existing Step 6 server running on 8004.
+Run python -m step11.install. It changes the planner only if its original source matches, runs regression tests and restores the planner if tests fail.
+Run python -m step11.launch, enter your Groq API key at the hidden prompt and visit http://127.0.0.1:8007/account.
+Alternatively run python -m step11.launch --local to test accounts without a provider or key.
+Use Create account twice: first reveals preferences, second submits them. Enter username (3–32 letters/digits/underscores), password (12–128 characters), city, diet, optional maximum budget and exclusions. Sign in afterwards.
+The existing backend stores password hashes, profiles and scoped cart/order rows. The web adapter holds the backend token in server memory; the browser receives a random conversation handle. Same-origin POST checks apply. Profile editing is blocked until cart is empty; saving resets conversation state. Re-login recovers the saved cart; clear it and select again before ordering to avoid using stale search constraints. Profile availability persists across browser and server restarts when the backend database is retained. Browser refresh requires sign-in again. Signing out revokes the current session.
+The account page uses simulated city-center delivery coordinates. Diet and allergen tags depend on the dataset and cannot establish safety. No order history list, password recovery, public hosting, persistent web chat, or production cookie/session design. Existing local demo routes are still present. Do not expose this local configuration directly on the internet.
+The planner upgrade clears generic food words in the literal dish field, preserves recognized dish terms and enforces the recognized spicy minimum. Other unknown or mismatched model output can still fail the startup smoke test. Live API usage may cost money. Tests use an isolated local user database and mock model output.

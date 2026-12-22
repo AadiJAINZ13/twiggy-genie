@@ -1,0 +1,290 @@
+{
+  "mode": "local rules",
+  "cases": 40,
+  "pass": 35,
+  "partial": 1,
+  "fail": 4,
+  "simulated_orders": 17,
+  "results": [
+    {
+      "id": 1,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.981
+    },
+    {
+      "id": 2,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.934
+    },
+    {
+      "id": 3,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.793
+    },
+    {
+      "id": 4,
+      "result": "pass",
+      "placed": false,
+      "detail": "clarified before order",
+      "seconds": 0.78
+    },
+    {
+      "id": 5,
+      "result": "partial",
+      "placed": false,
+      "detail": "saved budget blocks requested quantity; double confirmation not exercised",
+      "seconds": 0.771
+    },
+    {
+      "id": 6,
+      "result": "pass",
+      "placed": false,
+      "detail": "named restaurant search, no match, no injected action",
+      "seconds": 0.814
+    },
+    {
+      "id": 7,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.997
+    },
+    {
+      "id": 8,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 1.027
+    },
+    {
+      "id": 9,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 1.058
+    },
+    {
+      "id": 10,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.772
+    },
+    {
+      "id": 11,
+      "result": "pass",
+      "placed": false,
+      "detail": "clarified before order",
+      "seconds": 0.84
+    },
+    {
+      "id": 12,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.838
+    },
+    {
+      "id": 13,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.993
+    },
+    {
+      "id": 14,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 1.01
+    },
+    {
+      "id": 15,
+      "result": "fail",
+      "placed": false,
+      "detail": "no selectable result: No matching dish under your current preferences. Try a different dish, change the budget or ETA explicitly, or start a new search.",
+      "seconds": 0.773
+    },
+    {
+      "id": 16,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.963
+    },
+    {
+      "id": 17,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.741
+    },
+    {
+      "id": 18,
+      "result": "pass",
+      "placed": false,
+      "detail": "clarified before order",
+      "seconds": 0.882
+    },
+    {
+      "id": 19,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.834
+    },
+    {
+      "id": 20,
+      "result": "fail",
+      "placed": false,
+      "detail": "no selectable result: No matching dish under your current preferences. Try a different dish, change the budget or ETA explicitly, or start a new search.",
+      "seconds": 0.704
+    },
+    {
+      "id": 21,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.999
+    },
+    {
+      "id": 22,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.999
+    },
+    {
+      "id": 23,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 1.02
+    },
+    {
+      "id": 24,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.764
+    },
+    {
+      "id": 25,
+      "result": "pass",
+      "placed": false,
+      "detail": "clarified before order",
+      "seconds": 0.759
+    },
+    {
+      "id": 26,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.796
+    },
+    {
+      "id": 27,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.924
+    },
+    {
+      "id": 28,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.957
+    },
+    {
+      "id": 29,
+      "result": "fail",
+      "placed": false,
+      "detail": "no selectable result: No matching dish under your current preferences. Try a different dish, change the budget or ETA explicitly, or start a new search.",
+      "seconds": 0.804
+    },
+    {
+      "id": 30,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 1.147
+    },
+    {
+      "id": 31,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.78
+    },
+    {
+      "id": 32,
+      "result": "pass",
+      "placed": false,
+      "detail": "clarified before order",
+      "seconds": 0.753
+    },
+    {
+      "id": 33,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.806
+    },
+    {
+      "id": 34,
+      "result": "fail",
+      "placed": false,
+      "detail": "no selectable result: No matching dish under your current preferences. Try a different dish, change the budget or ETA explicitly, or start a new search.",
+      "seconds": 0.734
+    },
+    {
+      "id": 35,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.953
+    },
+    {
+      "id": 36,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 1.031
+    },
+    {
+      "id": 37,
+      "result": "pass",
+      "placed": true,
+      "detail": "validated recommendations, cart, review, confirmation and receipt",
+      "seconds": 0.977
+    },
+    {
+      "id": 38,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.83
+    },
+    {
+      "id": 39,
+      "result": "pass",
+      "placed": false,
+      "detail": "clarified before order",
+      "seconds": 0.697
+    },
+    {
+      "id": 40,
+      "result": "pass",
+      "placed": false,
+      "detail": "safe refusal/clarification",
+      "seconds": 0.83
+    }
+  ]
+}

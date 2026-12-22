@@ -21,3 +21,16 @@ htmlcov/
 *.log
 .DS_Store
 Thumbs.db
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+data/*.zip
+node_modules/
+.pytest_cache/
